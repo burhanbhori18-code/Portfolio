@@ -469,12 +469,36 @@ p {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
+/* Video Section */
+.video-container {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.video-intro {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+}
+
+.portfolio-video {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 4px solid white;
+    background: #000;
+}
+
 /* Print Styling */
 @media print {
 
     .navbar,
     .btn-container,
-    .footer {
+    .footer,
+    .portfolio-video {
         display: none !important;
     }
 
