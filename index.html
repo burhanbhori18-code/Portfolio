@@ -8,6 +8,10 @@
     <meta property="og:title" content="Burhan Bhori - Operations & Automation Portfolio">
     <meta property="og:description" content="Turning repetitive manual work into reliable automated systems.">
     <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="icon" href="favicon.png" type="image/png">
     <link rel="stylesheet" href="style.css">
     <meta name="description"
@@ -16,42 +20,45 @@
 
 <body>
 
-    <nav class="navbar">
+    <nav class="navbar fade-in-down">
         <div class="container">
             <div class="logo">Burhan Bhori</div>
             <div class="nav-links">
                 <a href="#skills">Skills</a>
                 <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
-                <a href="https://www.linkedin.com/in/burhantaherbhori/" target="_blank">Contact</a>
+                <a href="https://www.linkedin.com/in/burhantaherbhori/" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i> Contact
+                </a>
             </div>
         </div>
     </nav>
 
     <header class="hero">
-        <div class="container">
-            <!-- Profile Photo -->
-            <div class="profile-photo-container">
-                <img src="Profile Photo.png" alt="Burhan Bhori" class="profile-photo">
+        <div class="hero-content">
+            <div class="hero-photo-container">
+                <img src="Profile Photo.png" alt="Burhan Bhori" class="hero-photo">
             </div>
-            <span class="badge">Operations • Automation • Analytics</span>
+            <span class="tag">Operations • Automation • Analytics</span>
             <h1>Burhan Bhori</h1>
             <p>
                 I turn repetitive, error-prone operational work into reliable,
-                repeatable systems using clear logic and automation.
+                repeatable systems using logic, automation, and AI.
             </p>
-            <div class="btn-container">
-                <a href="https://www.linkedin.com/in/burhantaherbhori/" class="btn btn-primary" target="_blank">Connect
-                    on LinkedIn</a>
-                <a href="CV - Data Analyst - Burhan Bhori.pdf" class="btn btn-secondary" target="_blank">Download
-                    Resume</a>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn-secondary"><i class="fa-solid fa-arrow-down"></i> View Projects</a>
+                <a href="https://www.linkedin.com/in/burhantaherbhori/" class="btn-secondary" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="CV - Data Analyst - Burhan Bhori.pdf" class="btn-secondary" target="_blank"><i
+                        class="fa-solid fa-download"></i> Resume</a>
             </div>
         </div>
     </header>
 
     <section id="skills" class="section">
         <div class="container">
-            <h2>Core Strengths</h2>
+            <h2><i class="fa-solid fa-bolt"></i> Core Strengths</h2>
             <div class="skills-grid">
                 <div>Process Analysis</div>
                 <div>Automation Logic</div>
@@ -65,7 +72,7 @@
 
     <section id="experience" class="section">
         <div class="container">
-            <h2>Experience</h2>
+            <h2><i class="fa-solid fa-briefcase"></i> Experience</h2>
             <div class="timeline">
                 <div class="timeline-item">
                     <span class="timeline-date">Sep 2024 – Present</span>
@@ -105,35 +112,35 @@
 
     <section id="projects" class="section">
         <div class="container">
-            <h2>Key Projects</h2>
+            <h2><i class="fa-solid fa-gears"></i> Key Projects</h2>
 
             <div class="project-card">
-                <h3>TAL / Domain File Generator</h3>
+                <h3>⚙️ TAL / Domain File Generator</h3>
                 <p><strong>Problem:</strong> Manual domain creation took 4–5 hours with high risk of errors.</p>
-                <p><strong>What I built:</strong> A web-based tool that automatically maps countries to domains and
-                    flags missing data.</p>
+                <p><strong>Solution:</strong> A web-based tool that automatically maps countries to domains and flags
+                    missing data.</p>
                 <p><strong>Impact:</strong> Reduced turnaround to ~5 minutes and eliminated downstream errors.</p>
             </div>
 
             <div class="project-card">
-                <h3>Asset QA Automation</h3>
+                <h3>✅ Asset QA Automation</h3>
                 <p><strong>Problem:</strong> Manual QA of landing pages was slow and prone to human error.</p>
-                <p><strong>What I built:</strong> An automated tool that validates text consistency and checks banner
-                    usage against PDFs.</p>
+                <p><strong>Solution:</strong> An automated tool that validates text consistency and checks banner usage
+                    against PDFs.</p>
                 <p><strong>Impact:</strong> Eliminated repetitive manual checking and reduced missed errors.</p>
             </div>
 
             <div class="project-card">
-                <h3>Sales Navigator Profile Extraction <span class="tag">Personal Tool</span></h3>
+                <h3>🔍 Sales Navigator Profile Extraction <span class="tag">Personal Tool</span></h3>
                 <p><strong>Problem:</strong> Manual LinkedIn profile collection was too slow for scale.</p>
-                <p><strong>What I built:</strong> A Chrome-based workflow to extract ~2,500 profiles per session.</p>
+                <p><strong>Solution:</strong> A Chrome-based workflow to extract ~2,500 profiles per session.</p>
                 <p><strong>Impact:</strong> Enabled large-scale personal productivity and analysis.</p>
             </div>
 
             <div class="project-card">
-                <h3>CRM Opportunity & Product Data Fetch</h3>
+                <h3>📊 CRM Opportunity & Product Data Fetch</h3>
                 <p><strong>Problem:</strong> Standard CRM UI lacked visibility for combined data.</p>
-                <p><strong>What I built:</strong> A Chrome extension exporting opportunity data to Excel with deep-fetch
+                <p><strong>Solution:</strong> A Chrome extension exporting opportunity data to Excel with deep-fetch
                     capability.</p>
                 <p><strong>Impact:</strong> Provided instant, otherwise inaccessible data for reporting.</p>
             </div>
@@ -143,7 +150,7 @@
 
     <section id="looking-for" class="section">
         <div class="container">
-            <h2>What I'm Looking For</h2>
+            <h2><i class="fa-solid fa-magnifying-glass"></i> What I'm Looking For</h2>
             <p>I am seeking roles that leverage my ability to bridge operations and automation, such as:</p>
             <ul class="role-list">
                 <li>Data Analyst</li>

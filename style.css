@@ -198,20 +198,26 @@ p {
     letter-spacing: 0.5px;
 }
 
-/* Profile Photo Placeholder */
-.profile-photo-container {
-    margin-bottom: 20px;
-    display: flex;
-    justify-content: center;
+/* Hero Photo */
+.hero-photo-container {
+    margin-bottom: 25px;
 }
 
-.profile-photo {
-    width: 150px;
-    height: 150px;
+.hero-photo {
+    width: 160px;
+    height: 160px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid rgba(255, 255, 255, 0.5);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-actions {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 
